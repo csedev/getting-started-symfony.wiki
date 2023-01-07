@@ -1,17 +1,6 @@
-## Symfony
+## Overview
 
-### How to Create Symfony Project
-symfony new my_project_directory --version="6.2.*" --webapp
-
-The Docker files were installed with the Symfony CLI are replaced by the Docker configuration from package linked below.
-
-
-## Debugging
-
-When working on a Symfony application, a CLI debugging tool exists:
-`php bin/console`
-
-
+This project was created to act as a starting place for new Symfony-based projects.  It combines multiple projects (see below), and makes some adjustments for better security and deployment practices.
 
 ## Docker
 
