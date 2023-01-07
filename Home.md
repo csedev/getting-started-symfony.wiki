@@ -39,7 +39,7 @@ https://symfony.com/doc/current/setup/docker.html
 * Super-readable configuration
 
 ### Documentation
-To learn how to configure the containers, please see https://symfony.com/doc/current/setup/docker.html
+To learn how to configure the containers, please see https://github.com/dunglas/symfony-docker
 
 
 
