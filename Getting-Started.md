@@ -26,6 +26,10 @@ https://symfony.com/doc/current/setup/docker.html
 * Open https://localhost in your favorite web browser and [accept the auto-generated TLS certificate]
 * Run docker compose down --remove-orphans to stop the Docker containers.
 
+### Errors Starting Container
+
+* If the database connection hangs, comment the database URL in the .env variable.
+
 ### Container Features
 
 * Production, development and CI ready
