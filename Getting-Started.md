@@ -6,11 +6,10 @@ symfony new my_project_directory --version="6.2.*" --webapp
 The Docker files were installed with the Symfony CLI are replaced by the Docker configuration from package linked below.
 
 
-### Verify Project Details
+## Debugging
 
-When working on an existing Symfony application for the first time, it may be useful to run this command which displays information about the project:
-
-`php bin/console about`
+When working on a Symfony application, a CLI debugging tool exists:
+`php bin/console`
 
 
 
