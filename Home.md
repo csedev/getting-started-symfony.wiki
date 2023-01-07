@@ -38,6 +38,8 @@ https://symfony.com/doc/current/setup/docker.html
 * Just 2 services (PHP FPM and Caddy server)
 * Super-readable configuration
 
+### Documentation
+To learn how to configure the containers, please see https://symfony.com/doc/current/setup/docker.html
 
 
 
