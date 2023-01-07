@@ -23,7 +23,7 @@ https://symfony.com/doc/current/setup/docker.html
 * Run docker compose build --pull --no-cache to build fresh images
 * Run docker compose up (the logs will be displayed in the current shell)
 * Open https://localhost in your favorite web browser and [accept the auto-generated TLS certificate]
-* Run docker compose down --remove-orphans to stop the Docker containers.
+* Run docker-compose down --remove-orphans --volumes to stop the Docker containers.
 
 ### Errors Starting Container
 
